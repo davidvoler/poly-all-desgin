@@ -854,3 +854,6 @@ WS with Broker
 ### Generate sound with AI 
 - should we generate sound the old way? 
       - [] do a simple cost research
+
+
+
